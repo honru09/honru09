@@ -6,6 +6,8 @@
 
 *I ship code that wins bounties.*
 
+🔭 Currently: shipping bounty PRs on spaceapp · building gig-guard
+
 </div>
 
 ---
@@ -33,6 +35,6 @@
 
 <div align="center">
 
-*Built different. Ships fast. Gets paid.*
+*Based in Tokyo · Open to remote collaborations*
 
 </div>
