@@ -6,7 +6,7 @@
 
 *I ship code that wins bounties.*
 
-🔭 Currently: shipping bounty PRs on spaceapp · building gig-guard
+🔭 Currently: running a collectibles monitoring SaaS in production · building an AI storytelling platform
 
 </div>
 
@@ -14,13 +14,21 @@
 
 ## 🔥 What I do
 
-- **Bounty hunting** — I find open bounties and ship working PRs. Currently active on high-value open-source bounties.
-- **Full-stack builds** — TypeScript, Go, Python. From API design to WebGL rendering.
-- **Automation** — If it can be scripted, it should be. I build pipelines, scrapers, and agents.
+- **Full-stack builds** — TypeScript, Python, Java. From API design to WebGL rendering.
+- **AI agent tooling** — multi-agent orchestration, LLM classification pipelines, automation that runs itself.
+- **Bounty hunting** — I find open bounties and ship working PRs, tests included.
+
+## 📌 Selected work
+
+- [tokusatsu-monitoring-platform](https://github.com/honru09/tokusatsu-monitoring-platform) — marketplace monitoring pipeline for tokusatsu collectibles (search → classify → review → price refresh), live in production
+- [storyverse](https://github.com/honru09/storyverse) — AI interactive fiction: season-based branching stories with a persistent avatar across worlds
+- [gig-guard](https://github.com/honru09/gig-guard) — trilingual (EN/JA/ZH) freelance-gig scam detector, LLM-powered
+- [spaceapp](https://github.com/honru09/spaceapp) (contributor) — workspace that runs several AI coding CLIs side by side; my bounty PRs live here
+- [lw-terminal](https://github.com/honru09/lw-terminal) — paper-trading terminal in the browser
 
 ## 🛠️ Stack
 
-`TypeScript` `Go` `Python` `Node.js` `WebGL` `Temporal` `Docker` `PostgreSQL`
+`TypeScript` `Python` `Java` `Go` `Node.js` `Docker` `PostgreSQL` `Temporal` `WebGL`
 
 ## 📊 Stats
 
@@ -30,6 +38,7 @@
 ## 📫 Reach me
 
 - GitHub: [@honru09](https://github.com/honru09)
+- LinkedIn: [Xingrun (Rowan) Wang](https://www.linkedin.com/in/xingrun-wang-8364b7295)
 
 ---
 
