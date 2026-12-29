@@ -35,6 +35,12 @@
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=honru09&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=honru09&layout=compact&theme=tokyonight&hide_border=true)
 
+## 🧰 Micro-products
+
+Small tools I built for my own work, packaged for others (disclosure: my own paid products; free checklists/samples included):
+
+- [micro-products](https://github.com/honru09/micro-products) — follow-up automation reliability kit ($9.99), visa requirements dataset snapshot ($4.99), freelance application email templates EN/JP ($2.99)
+
 ## 📫 Reach me
 
 - GitHub: [@honru09](https://github.com/honru09)
